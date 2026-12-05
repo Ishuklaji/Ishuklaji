@@ -16,9 +16,9 @@
 
   <circle cx="247.5" cy="71" r="40" fill="none" stroke="#FB8C00" stroke-width="5"/>
   <path d="M247.5 19.5 c-3 4 -6 7 -6 11 a6 6 0 0 0 12 0 c0 -3 -2 -5 -3 -7 c-1 2 -2 3 -3 3 z" fill="#FB8C00"/>
-  <text class="cur-num" x="247.5" y="81" text-anchor="middle">251</text>
+  <text class="cur-num" x="247.5" y="81" text-anchor="middle">0</text>
   <text class="cur-label" x="247.5" y="138" text-anchor="middle">Current Streak</text>
-  <text class="date" x="247.5" y="160" text-anchor="middle">Mar 28 - Dec 3</text>
+  <text class="date" x="247.5" y="160" text-anchor="middle"></text>
 
   <text class="num" x="412.5" y="79" text-anchor="middle">251</text>
   <text class="label" x="412.5" y="115" text-anchor="middle">Longest Streak</text>
