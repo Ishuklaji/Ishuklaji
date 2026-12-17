@@ -2,7 +2,7 @@ name: Update streak card
 
 on:
   schedule:
-    - cron: "30 */6 * * *"
+    - cron: "15 * * * *"
   workflow_dispatch:
   push:
     branches: [master]
